@@ -1,0 +1,38 @@
+# LangChain
+langchain
+langchain-core
+langchain-community
+langchain-openai
+
+# Mistral
+langchain-mistralai
+mistralai
+
+# Environment Variables
+python-dotenv
+
+# HTTP
+httpx
+requests
+
+# Token Counting
+tiktoken
+
+# API
+fastapi
+uvicorn
+
+# Agents
+langgraph
+
+# Vector Store
+faiss-cpu
+
+# Hugging Face
+langchain-huggingface
+transformers
+huggingface-hub
+torch
+
+# Embeddings
+sentence-transformers
